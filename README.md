@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Figures/logo.webp" alt="Baddel" width="220">
+<img src="Figures/logo.png" alt="Baddel" width="220">
 
 <h2>AI-Powered Sustainable Item Exchange and Reward System</h2>
 
