@@ -511,7 +511,7 @@ Jeddah, Saudi Arabia
 
 <div align="center">
 
-<img src="Figures/logo.webp" alt="Baddel" width="100">
+<img src="Figures/logo.png" alt="Baddel" width="100">
 
 ### Give Furniture a Second Life.
 
