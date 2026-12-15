@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Figures/logo.png" alt="Baddel" width="220">
+<img src="Figures/logo.png" alt="Baddel" width="120">
 
 <h2>AI-Powered Sustainable Item Exchange and Reward System</h2>
 
@@ -671,27 +671,23 @@ The complete academic report presents the research background, literature review
 
 <div align="center">
 
-| Team Members |
-|---|
-| Afnan Kamel |
-| Afrah Bashaddadah |
-| Aya Mohammed |
+**Afnan Kamel** &nbsp; · &nbsp; **Afrah Bashaddadah** &nbsp; · &nbsp; **Aya Mohammed**
 
-### Project Supervisor
+**Supervised by**
 
-**Dr. Mohammad Nauman**
+Dr. Mohammad Nauman
 
-### Academic Information
+</div>
 
-**Effat University**
+---
 
-College of Engineering
+<div align="center">
 
-Department of Computer Science
+### Effat University
 
-CS4177 — Senior Project II
+College of Engineering · Department of Computer Science
 
-Fall 2026
+CS4177 — Senior Project II | Fall 2026
 
 Jeddah, Saudi Arabia
 
@@ -701,12 +697,12 @@ Jeddah, Saudi Arabia
 
 <div align="center">
 
-<img src="Figures/logo.png" alt="Baddel" width="100">
+<img src="Figures/logo.png" alt="Baddel" width="65">
 
-### Give Furniture a Second Life.
+**Give Furniture a Second Life.**
 
-Artificial Intelligence · Sustainability · Circular Economy
+<sub>Artificial Intelligence · Sustainability · Circular Economy</sub>
 
-**Baddel © 2026**
+<sub>© 2026 Baddel</sub>
 
 </div>
