@@ -673,9 +673,7 @@ The complete academic report presents the research background, literature review
 
 **Afnan Kamel** &nbsp; · &nbsp; **Afrah Bashaddadah** &nbsp; · &nbsp; **Aya Mohammed**
 
-**Supervised by**
-
-Dr. Mohammad Nauman
+**Supervised by:** Dr. Mohammad Nauman
 
 </div>
 
