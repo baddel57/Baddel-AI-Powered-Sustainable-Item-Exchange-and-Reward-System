@@ -1,0 +1,30 @@
+{
+  "names": {
+    "0": "bed",
+    "1": "sofa",
+    "2": "chair",
+    "3": "table",
+    "4": "lamp",
+    "5": "tv",
+    "6": "laptop",
+    "7": "wardrobe",
+    "8": "window",
+    "9": "door",
+    "10": "potted plant",
+    "11": "photo frame"
+  },
+  "name_map": {
+    "sofa": "sofa",
+    "chair": "chair",
+    "table": "table"
+  },
+  "imgsz": 640,
+  "conf": 0.35,
+  "seat_model": "ViT-B-32/openai",
+  "seat_prompts": {
+    "1": "a photo of a single-seat armchair",
+    "2": "a photo of a two-seater sofa, a loveseat",
+    "3": "a photo of a three-seater sofa",
+    "4": "a photo of a large four-seater sofa or sectional"
+  }
+}

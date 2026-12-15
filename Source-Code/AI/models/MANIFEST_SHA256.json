@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "description": "SHA-256 manifest of files copied unmodified from the original Baddel System 1 and System 2 deliverables. copy == original was asserted byte-for-byte when this manifest was generated.",
+  "hash_algorithm": "sha256",
+  "source_archives_sha256": {
+    "Baddel_AI_3class-20261208T141505Z-1-001.zip": "4205d6f89cbfda8cea7e576ccc341e6ac97384aa919b6ad140e3d0610f2cf2ac",
+    "Furniture_Damage_Model.zip": "ab5fde52bcf5daf58f4e707f822f1c4f924c16d02f2ad511e30c7c91988ca62e",
+    "filesToRunTheModel.zip": "020b8e4e22724de105ea4c674727fe2703baf9c6e95885feffa18a0b8e6a9d7b"
+  },
+  "files": {
+    "baddel_ai/vendor/baddel_inference.py": {
+      "sha256": "2fa5597c954b4eba135435d9326db6bd571f6efe8c673853e17ca4c98161e0ba",
+      "size_bytes": 10115,
+      "original_sha256": "2fa5597c954b4eba135435d9326db6bd571f6efe8c673853e17ca4c98161e0ba",
+      "source_archive": "filesToRunTheModel.zip",
+      "source_member": "baddel_inference.py"
+    },
+    "models/system1_furniture/classes.json": {
+      "sha256": "88410238094b8ca3036a8e48e7b2721a946990b2c0febc4e82c6d256b893e5e8",
+      "size_bytes": 95,
+      "original_sha256": "88410238094b8ca3036a8e48e7b2721a946990b2c0febc4e82c6d256b893e5e8",
+      "source_archive": "Baddel_AI_3class-20261208T141505Z-1-001.zip (also nested in filesToRunTheModel.zip)",
+      "source_member": "Baddel_AI_3class/yolo_runs/export/classes.json"
+    },
+    "models/system1_furniture/detector.json": {
+      "sha256": "e5de449efe17c61069500299738c15989ba4c34135345088abccf0cf9f2e7a4a",
+      "size_bytes": 625,
+      "original_sha256": "e5de449efe17c61069500299738c15989ba4c34135345088abccf0cf9f2e7a4a",
+      "source_archive": "Baddel_AI_3class-20261208T141505Z-1-001.zip (also nested in filesToRunTheModel.zip)",
+      "source_member": "Baddel_AI_3class/yolo_runs/export/detector.json"
+    },
+    "models/system1_furniture/furniture_detector.pt": {
+      "sha256": "69fb9c867c828d952ce690d14899c12615c5d6ac20651e93bc37eb312d856417",
+      "size_bytes": 76015459,
+      "original_sha256": "69fb9c867c828d952ce690d14899c12615c5d6ac20651e93bc37eb312d856417",
+      "source_archive": "Baddel_AI_3class-20261208T141505Z-1-001.zip (also nested in filesToRunTheModel.zip)",
+      "source_member": "Baddel_AI_3class/yolo_runs/export/furniture_detector.pt"
+    },
+    "models/system1_furniture/furniture_type_cls.pt": {
+      "sha256": "847bb195f9777e63a2f39a995c0154bea82baa42e01318e95518a109b4670f68",
+      "size_bytes": 20883990,
+      "original_sha256": "847bb195f9777e63a2f39a995c0154bea82baa42e01318e95518a109b4670f68",
+      "source_archive": "Baddel_AI_3class-20261208T141505Z-1-001.zip (also nested in filesToRunTheModel.zip)",
+      "source_member": "Baddel_AI_3class/yolo_runs/export/furniture_type_cls.pt"
+    },
+    "models/system2_damage/README.md": {
+      "sha256": "7756a90c903d9203f215b82a4d3cd9b96cb62a2dc78698ee39eb83097d59f7c3",
+      "size_bytes": 2180,
+      "original_sha256": "7756a90c903d9203f215b82a4d3cd9b96cb62a2dc78698ee39eb83097d59f7c3",
+      "source_archive": "Furniture_Damage_Model.zip",
+      "source_member": "Furniture_Damage_Model/README.md"
+    },
+    "models/system2_damage/configs/deployment_config.json": {
+      "sha256": "de085803485a638967606402ea07c8868b4d0d5e9c7fe0fef356494700cfd072",
+      "size_bytes": 541,
+      "original_sha256": "de085803485a638967606402ea07c8868b4d0d5e9c7fe0fef356494700cfd072",
+      "source_archive": "Furniture_Damage_Model.zip",
+      "source_member": "Furniture_Damage_Model/configs/deployment_config.json"
+    },
+    "models/system2_damage/inference/furniture_inference.py": {
+      "sha256": "6958c6aeb3b3381ed4688c2bdb9a3dfe164198952440bd682716132032184716",
+      "size_bytes": 10774,
+      "original_sha256": "6958c6aeb3b3381ed4688c2bdb9a3dfe164198952440bd682716132032184716",
+      "source_archive": "Furniture_Damage_Model.zip",
+      "source_member": "Furniture_Damage_Model/inference/furniture_inference.py"
+    },
+    "models/system2_damage/inference/furniture_preprocessing.py": {
+      "sha256": "0597f67cd3ca3ce94a69adfd361e8f558e2b6f7476f6de9bb2cdc05b1766c3e1",
+      "size_bytes": 2013,
+      "original_sha256": "0597f67cd3ca3ce94a69adfd361e8f558e2b6f7476f6de9bb2cdc05b1766c3e1",
+      "source_archive": "Furniture_Damage_Model.zip",
+      "source_member": "Furniture_Damage_Model/inference/furniture_preprocessing.py"
+    },
+    "models/system2_damage/models/students/M4_T1_a0.3_seed42.pt": {
+      "sha256": "32a7df283f480abfaa0b8187f70c23b8f64c509b0c62d24eb0f43387d5815b2a",
+      "size_bytes": 12088955,
+      "original_sha256": "32a7df283f480abfaa0b8187f70c23b8f64c509b0c62d24eb0f43387d5815b2a",
+      "source_archive": "Furniture_Damage_Model.zip",
+      "source_member": "Furniture_Damage_Model/models/students/M4_T1_a0.3_seed42.pt"
+    },
+    "models/system2_damage/predict.py": {
+      "sha256": "ab177668cf9a0d28381adebd31fcdeb258abc35d06fe8517c3ca3a318a012880",
+      "size_bytes": 561,
+      "original_sha256": "ab177668cf9a0d28381adebd31fcdeb258abc35d06fe8517c3ca3a318a012880",
+      "source_archive": "Furniture_Damage_Model.zip",
+      "source_member": "Furniture_Damage_Model/predict.py"
+    },
+    "models/system2_damage/requirements.txt": {
+      "sha256": "ec8cf272774597f52b0e4f798273ca6410d447e2e772696e6af842dc4a362013",
+      "size_bytes": 64,
+      "original_sha256": "ec8cf272774597f52b0e4f798273ca6410d447e2e772696e6af842dc4a362013",
+      "source_archive": "Furniture_Damage_Model.zip",
+      "source_member": "Furniture_Damage_Model/requirements.txt"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.env
+firebase-service-account.json
+test-auth.js
+test-users.js
+google-drive-credentials.json
+google-drive-token.json

@@ -1,0 +1,9 @@
+{
+  "classes": [
+    "chair",
+    "sofa",
+    "table"
+  ],
+  "imgsz": 320,
+  "threshold": 0.7
+}

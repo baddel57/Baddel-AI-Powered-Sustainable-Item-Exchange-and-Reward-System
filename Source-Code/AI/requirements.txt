@@ -1,0 +1,21 @@
+# Baddel Integrated AI - Runtime requirements
+# Intended Python versions: 3.11 and 3.12
+#
+# Environments used during development and testing:
+# Python 3.12.3 / Linux / CPU
+# Python 3.11.9 / Windows / CPU
+#
+# Final deployment regression testing is pending.
+# macOS and GPU/CUDA execution remain unverified.
+
+torch==2.10.0
+torchvision==0.25.0
+ultralytics==8.4.230
+numpy>=1.26,<3
+Pillow>=10,<14
+pandas>=2.1
+matplotlib>=3.8
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
+pi-heif==1.4.0

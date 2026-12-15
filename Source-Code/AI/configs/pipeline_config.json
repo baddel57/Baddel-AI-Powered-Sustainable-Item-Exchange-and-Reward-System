@@ -1,0 +1,61 @@
+
+{
+  "schema_version": 1,
+  "paths": {
+    "system1_dir": "models/system1_furniture",
+    "system2_dir": "models/system2_damage",
+    "manifest": "models/MANIFEST_SHA256.json"
+  },
+  "integrity": {
+    "verify_on_startup": true
+  },
+  "device": "cpu",
+  "deployment": {
+    "mode": "same_item",
+    "damage_strategy": "full_image",
+    "review_policy": "submission_evidence_v2",
+    "multiple_furniture_requires_review": true,
+    "physical_identity_verified": false
+  },
+  "damage_crop": {
+    "padding_fraction": 0.10,
+    "min_side_px": 64,
+    "padding_basis": "Longer side of the detector box, applied on all four sides.",
+    "selected_research_padding_fraction": 0.30,
+    "status": "RESEARCH ONLY - cropping was evaluated, but full-image assessment performed better on development data."
+  },
+  "input_modes": {
+    "same_item": {
+      "min_images": 2,
+      "max_images": 3
+    },
+    "multiple_items": {
+      "min_images": 2,
+      "max_images": 3
+    }
+  },
+  "target_selection": {
+    "dominance_area_ratio": 2.0,
+    "description": "The largest detection is selected as a candidate target only when its area is at least twice the second largest. Target selection supports detection diagnostics and research cropping. In production, multiple supported furniture detections require manual review regardless of dominance.",
+    "status": "FUNCTIONALLY TESTED - dominance threshold not independently optimized"
+  },
+  "overlap": {
+    "diagnostic_iou": 0.10,
+    "diagnostic_containment": 0.50,
+    "review_iou": 0.40,
+    "review_same_class_containment": 0.80,
+    "review_cross_class_containment": null,
+    "same_item_review_if_target_overlapped": true,
+    "description": "Containment is intersection area divided by the smaller box area. Overlapping detections are reported, not removed. Review thresholds provide additional safety checks. Multiple supported furniture detections independently require manual review in the production workflow.",
+    "status": "RETAINED SAFETY HEURISTICS - thresholds not independently optimized"
+  },
+  "locked_original_settings": {
+    "system1_classification_pad_fraction": 0.03,
+    "system1_classifier_threshold": 0.70,
+    "system1_detector_conf": 0.35,
+    "system2_t_low": 0.19,
+    "system2_t_high": 0.5900000000000001,
+    "system2_classification_threshold": 0.48,
+    "note": "Informational copies of the original model settings. Runtime integrity and locked-value checks protect the preserved models and checked thresholds."
+  }
+}

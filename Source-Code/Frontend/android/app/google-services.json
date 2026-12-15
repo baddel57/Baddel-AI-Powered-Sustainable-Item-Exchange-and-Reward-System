@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "900775846310",
+    "project_id": "baddel-a57yy",
+    "storage_bucket": "baddel-a57yy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900775846310:android:47bd60e96f0daf4b33af67",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPWJrn6xd-W14na4RaRc0-QNtarRk-Y2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
