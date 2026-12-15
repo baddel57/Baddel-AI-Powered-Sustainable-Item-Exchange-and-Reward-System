@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Figures/logo.png" alt="Baddel" width="120">
+<img src="Figures/logo.png" alt="Baddel" width="190">
 
 <h2>AI-Powered Sustainable Item Exchange and Reward System</h2>
 
